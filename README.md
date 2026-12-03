@@ -14,6 +14,7 @@ Este repositorio es mi rincón de prácticas para la asignatura de Programación
 
 - [Relación 1](./Ejercicios%20DART/Relacion%201): primeros pasos con Dart, variables, tipos, null safety, condiciones y ejercicios introductorios.
 - [Relación 2](./Ejercicios%20DART/Relacion2): ejercicios más completos, con lógica, control de flujo y práctica de programación más estructurada.
+- [Relación 3](./Ejercicios%20DART/Relacion%203): entrada por teclado, números aleatorios, manejo de Strings, conversiones de tipos y menús con listas.
 
 ##  Relación 1 — los primeros pasos
 
@@ -61,10 +62,25 @@ Carpeta: [Relacion2](./Ejercicios%20DART/Relacion2)
 - [ejercicio_20.dart](./Ejercicios%20DART/Relacion2/ejercicio_20.dart) — cierre de la relación con un repaso más completo.
 - [lib_estadisticas.dart](./Ejercicios%20DART/Relacion2/lib_estadisticas.dart) — biblioteca auxiliar para estadísticas o utilidades.
 
+##  Relación 3 — Strings, entrada de datos y programas interactivos
+
+En esta relación los programas empiezan a hablar con el usuario: se leen datos por teclado, se trabaja a fondo con cadenas de texto, se convierten tipos y se montan pequeños menús.
+
+Carpeta: [Relacion 3](./Ejercicios%20DART/Relacion%203)
+
+- [ejercicio_02.dart](./Ejercicios%20DART/Relacion%203/ejercicio_02.dart) — juego de "adivina un número entre 1 y 100" con pistas y contador de intentos.
+- [ejercicio_03.dart](./Ejercicios%20DART/Relacion%203/ejercicio_03.dart) — comprobar si una frase está en mayúsculas, minúsculas o mezclada, y strings multilínea.
+- [ejercicio_04.dart](./Ejercicios%20DART/Relacion%203/ejercicio_04.dart) — concatenar un String con int, double, bool, List, Map y Set usando `toString()`.
+- [ejercicio_05.dart](./Ejercicios%20DART/Relacion%203/ejercicio_05.dart) — el caso inverso: convertir Strings a otros tipos con `parse()`.
+- [ejercicio_06.dart](./Ejercicios%20DART/Relacion%203/ejercicio_06.dart) — invertir una frase por palabras y por caracteres, y detectar palíndromos.
+- [ejercicio_07.dart](./Ejercicios%20DART/Relacion%203/ejercicio_07.dart) — buscar una subcadena dentro de una frase y su primera y última posición.
+- [ejercicio_13.dart](./Ejercicios%20DART/Relacion%203/ejercicio_13.dart) — menú de operaciones sobre una lista de colores (añadir, eliminar, buscar y mostrar).
+
 ##  Resumen rápido
 
 - Relación 1: fundamentos, sintaxis y primeros pasos.
 - Relación 2: más profundidad, más lógica y más práctica real.
+- Relación 3: Strings, entrada de datos, conversiones y programas interactivos.
 
 <div align="center">
   <sub>Proyecto de prácticas de Dart y Flutter para la asignatura de Programación Multimedia.</sub>
