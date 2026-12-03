@@ -6,25 +6,22 @@ vez
 
 import 'dart:io';
 
-String reverseString(String str){
-  List<String> palabras = str.split(" ").reversed.toList();
+void main() {
+  print('Introduce una frase:');
+  String frase = stdin.readLineSync() ?? '';
 
-  String reversed = "";
-  palabras.forEach((palabra) {
-    reversed += palabra + " ";
-  });
-// devolver la lista de palabras invertida como una cadena
-  return reversed;
+  print('Introduce la subcadena a buscar:');
+  String subcadena = stdin.readLineSync() ?? '';
 
-}
-
-String reverseLetras (String str){
-  return str.split('').reversed.join();
-}
-
-bool isPalindromo(String str){
-  bool esPalindromo = false;
-
-  String strNoSpace = str.replaceAll(" ","").toLowerCase();
-  
+  if (subcadena.isEmpty) {
+    print('No se ha introducido ninguna subcadena.');
+  } else if (frase.contains(subcadena)) {
+    int primera = frase.indexOf(subcadena);
+    int ultima = frase.lastIndexOf(subcadena);
+    print('La subcadena "$subcadena" está contenida en la frase.');
+    print('Primera posición: $primera');
+    print('Última posición: $ultima');
+  } else {
+    print('La subcadena "$subcadena" no está contenida en la frase.');
+  }
 }

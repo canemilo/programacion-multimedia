@@ -71,10 +71,11 @@ Carpeta: [Relacion 3](./Ejercicios%20DART/Relacion%203)
 - [ejercicio_02.dart](./Ejercicios%20DART/Relacion%203/ejercicio_02.dart) — juego de "adivina un número entre 1 y 100" con pistas y contador de intentos.
 - [ejercicio_03.dart](./Ejercicios%20DART/Relacion%203/ejercicio_03.dart) — comprobar si una frase está en mayúsculas, minúsculas o mezclada, y strings multilínea.
 - [ejercicio_04.dart](./Ejercicios%20DART/Relacion%203/ejercicio_04.dart) — concatenar un String con int, double, bool, List, Map y Set usando `toString()`.
-- [ejercicio_05.dart](./Ejercicios%20DART/Relacion%203/ejercicio_05.dart) — el caso inverso: convertir Strings a otros tipos con `parse()`.
+- [ejercicio_05.dart](./Ejercicios%20DART/Relacion%203/ejercicio_05.dart) — el caso inverso: convertir Strings a otros tipos con `parse()`, JSON para List/Map/Set, enums y formato de doubles.
 - [ejercicio_06.dart](./Ejercicios%20DART/Relacion%203/ejercicio_06.dart) — invertir una frase por palabras y por caracteres, y detectar palíndromos.
 - [ejercicio_07.dart](./Ejercicios%20DART/Relacion%203/ejercicio_07.dart) — buscar una subcadena dentro de una frase y su primera y última posición.
 - [ejercicio_13.dart](./Ejercicios%20DART/Relacion%203/ejercicio_13.dart) — menú de operaciones sobre una lista de colores (añadir, eliminar, buscar y mostrar).
+- [common.dart](./Ejercicios%20DART/Relacion%203/common.dart) — función `menu()` reutilizable para pedir una opción válida por teclado.
 
 ##  Resumen rápido
 
