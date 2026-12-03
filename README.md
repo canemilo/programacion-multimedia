@@ -13,7 +13,7 @@ Este repositorio es mi rincón de prácticas para la asignatura de Programación
 ##  Qué contiene este proyecto
 
 - [Relación 1](./Ejercicios%20DART/Relacion%201): primeros pasos con Dart, variables, tipos, null safety, condiciones y ejercicios introductorios.
-- [Relación 2](./Ejercicios%20DART/Relacion2): ejercicios más completos, con lógica, control de flujo y práctica de programación más estructurada.
+- [Relación 2](./Ejercicios%20DART/Relacion%202): ejercicios más completos, con lógica, control de flujo y práctica de programación más estructurada.
 - [Relación 3](./Ejercicios%20DART/Relacion%203): entrada por teclado, números aleatorios, manejo de Strings, conversiones de tipos y menús con listas.
 
 ##  Relación 1 — los primeros pasos
@@ -38,29 +38,29 @@ Carpeta: [Relacion 1](./Ejercicios%20DART/Relacion%201)
 
  Aqui hay más lógica, más decisiones, más control de flujo y más sensación de resolver problemas de programación con estructura.
 
-Carpeta: [Relacion2](./Ejercicios%20DART/Relacion2)
+Carpeta: [Relacion 2](./Ejercicios%20DART/Relacion%202)
 
-- [ejercicio_01.dart](./Ejercicios%20DART/Relacion2/ejercicio_01.dart) — vuelta a los fundamentos, pero con un nivel un poco más sólido.
-- [ejercicio_02.dart](./Ejercicios%20DART/Relacion2/ejercicio_02.dart) — variables, tipos, listas y mapas.
-- [ejercicio_03.dart](./Ejercicios%20DART/Relacion2/ejercicio_03.dart) — uso de const, final y cálculo con fechas.
-- [ejercicio_04.dart](./Ejercicios%20DART/Relacion2/ejercicio_04.dart) — null safety y revisión de valores nulos.
-- [ejercicio_05.dart](./Ejercicios%20DART/Relacion2/ejercicio_05.dart) — más trabajo con condiciones y clasificación de datos.
-- [ejercicio_06.dart](./Ejercicios%20DART/Relacion2/ejercicio_06.dart) — calculadora con switch y lógica más ordenada.
-- [ejercicio_07.dart](./Ejercicios%20DART/Relacion2/ejercicio_07.dart) — bucles y acumulaciones.
-- [ejercicio_08.dart](./Ejercicios%20DART/Relacion2/ejercicio_08.dart) — funciones y fechas; ya se nota programación más estructurada.
-- [ejercicio_09.dart](./Ejercicios%20DART/Relacion2/ejercicio_09.dart) — práctica de lógica y control de flujo.
-- [ejercicio_10.dart](./Ejercicios%20DART/Relacion2/ejercicio_10.dart) — ejercicio con más cálculo y toma de decisiones.
-- [ejercicio_11.dart](./Ejercicios%20DART/Relacion2/ejercicio_11.dart) — estructura y condiciones aplicadas a problemas sencillos.
-- [ejercicio_12.dart](./Ejercicios%20DART/Relacion2/ejercicio_12.dart) — práctica con bucles y lógica condicional.
-- [ejercicio_13.dart](./Ejercicios%20DART/Relacion2/ejercicio_13.dart) — consolidación de conceptos clave.
-- [ejercicio_14.dart](./Ejercicios%20DART/Relacion2/ejercicio_14.dart) — ejercicio orientado a entrada/salida y flujo del programa.
-- [ejercicio_15.dart](./Ejercicios%20DART/Relacion2/ejercicio_15.dart) — práctica de programación secuencial y estructurada.
-- [ejercicio_16.dart](./Ejercicios%20DART/Relacion2/ejercicio_16.dart) — lógica con decisiones y control del flujo.
-- [ejercicio_17.dart](./Ejercicios%20DART/Relacion2/ejercicio_17.dart) — consolidación con variables y procesos básicos.
-- [ejercicio_18.dart](./Ejercicios%20DART/Relacion2/ejercicio_18.dart) — ejercicio con datos y estructuras sencillas.
-- [ejercicio_19.dart](./Ejercicios%20DART/Relacion2/ejercicio_19.dart) — lógica de condiciones y resolución de problema.
-- [ejercicio_20.dart](./Ejercicios%20DART/Relacion2/ejercicio_20.dart) — cierre de la relación con un repaso más completo.
-- [lib_estadisticas.dart](./Ejercicios%20DART/Relacion2/lib_estadisticas.dart) — biblioteca auxiliar para estadísticas o utilidades.
+- [ejercicio_01.dart](./Ejercicios%20DART/Relacion%202/ejercicio_01.dart) — vuelta a los fundamentos, pero con un nivel un poco más sólido.
+- [ejercicio_02.dart](./Ejercicios%20DART/Relacion%202/ejercicio_02.dart) — variables, tipos, listas y mapas.
+- [ejercicio_03.dart](./Ejercicios%20DART/Relacion%202/ejercicio_03.dart) — uso de const, final y cálculo con fechas.
+- [ejercicio_04.dart](./Ejercicios%20DART/Relacion%202/ejercicio_04.dart) — null safety y revisión de valores nulos.
+- [ejercicio_05.dart](./Ejercicios%20DART/Relacion%202/ejercicio_05.dart) — más trabajo con condiciones y clasificación de datos.
+- [ejercicio_06.dart](./Ejercicios%20DART/Relacion%202/ejercicio_06.dart) — calculadora con switch y lógica más ordenada.
+- [ejercicio_07.dart](./Ejercicios%20DART/Relacion%202/ejercicio_07.dart) — bucles y acumulaciones.
+- [ejercicio_08.dart](./Ejercicios%20DART/Relacion%202/ejercicio_08.dart) — funciones y fechas; ya se nota programación más estructurada.
+- [ejercicio_09.dart](./Ejercicios%20DART/Relacion%202/ejercicio_09.dart) — práctica de lógica y control de flujo.
+- [ejercicio_10.dart](./Ejercicios%20DART/Relacion%202/ejercicio_10.dart) — ejercicio con más cálculo y toma de decisiones.
+- [ejercicio_11.dart](./Ejercicios%20DART/Relacion%202/ejercicio_11.dart) — estructura y condiciones aplicadas a problemas sencillos.
+- [ejercicio_12.dart](./Ejercicios%20DART/Relacion%202/ejercicio_12.dart) — práctica con bucles y lógica condicional.
+- [ejercicio_13.dart](./Ejercicios%20DART/Relacion%202/ejercicio_13.dart) — consolidación de conceptos clave.
+- [ejercicio_14.dart](./Ejercicios%20DART/Relacion%202/ejercicio_14.dart) — ejercicio orientado a entrada/salida y flujo del programa.
+- [ejercicio_15.dart](./Ejercicios%20DART/Relacion%202/ejercicio_15.dart) — práctica de programación secuencial y estructurada.
+- [ejercicio_16.dart](./Ejercicios%20DART/Relacion%202/ejercicio_16.dart) — lógica con decisiones y control del flujo.
+- [ejercicio_17.dart](./Ejercicios%20DART/Relacion%202/ejercicio_17.dart) — consolidación con variables y procesos básicos.
+- [ejercicio_18.dart](./Ejercicios%20DART/Relacion%202/ejercicio_18.dart) — ejercicio con datos y estructuras sencillas.
+- [ejercicio_19.dart](./Ejercicios%20DART/Relacion%202/ejercicio_19.dart) — lógica de condiciones y resolución de problema.
+- [ejercicio_20.dart](./Ejercicios%20DART/Relacion%202/ejercicio_20.dart) — cierre de la relación con un repaso más completo.
+- [lib_estadisticas.dart](./Ejercicios%20DART/Relacion%202/lib_estadisticas.dart) — biblioteca auxiliar para estadísticas o utilidades.
 
 ##  Relación 3 — Strings, entrada de datos y programas interactivos
 
