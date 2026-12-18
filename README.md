@@ -15,6 +15,7 @@ Este repositorio es mi rincón de prácticas para la asignatura de Programación
 - [Relación 1](./Ejercicios%20DART/Relacion%201): primeros pasos con Dart, variables, tipos, null safety, condiciones y ejercicios introductorios.
 - [Relación 2](./Ejercicios%20DART/Relacion%202): ejercicios más completos, con lógica, control de flujo y práctica de programación más estructurada.
 - [Relación 3](./Ejercicios%20DART/Relacion%203): entrada por teclado, números aleatorios, manejo de Strings, conversiones de tipos y menús con listas.
+- [Relación 4](./Ejercicios%20DART/Relacion%204): programación orientada a objetos: clases, herencia, clases abstractas, mixins y testing.
 
 ##  Relación 1 — los primeros pasos
 
@@ -77,11 +78,37 @@ Carpeta: [Relacion 3](./Ejercicios%20DART/Relacion%203)
 - [ejercicio_13.dart](./Ejercicios%20DART/Relacion%203/ejercicio_13.dart) — menú de operaciones sobre una lista de colores (añadir, eliminar, buscar y mostrar).
 - [common.dart](./Ejercicios%20DART/Relacion%203/common.dart) — función `menu()` reutilizable para pedir una opción válida por teclado.
 
+##  Relación 4 — clases y orientación a objetos
+
+Aquí el salto es grande: se deja de escribir funciones sueltas y se empieza a modelar con clases. Constructores, `toString()`, getters, herencia, clases abstractas, mixins y, al final, tests unitarios con el paquete `test`.
+
+Carpeta: [Relacion 4](./Ejercicios%20DART/Relacion%204)
+
+- [ej01_persona.dart](./Ejercicios%20DART/Relacion%204/ej01_persona.dart) — refactorizar un mapa a una clase `Persona` con constructor, descripción y `toString()`.
+- [ej02_restaurant.dart](./Ejercicios%20DART/Relacion%204/ej02_restaurant.dart) — ampliar la clase `Restaurant` para contar, añadir y calcular la media de ratings.
+- [ej03_bandera_franjas.dart](./Ejercicios%20DART/Relacion%204/ej03_bandera_franjas.dart) — clase `BanderaFranjas` con enum de orientación, comparación de banderas e inversión de colores y orientación.
+- [ej04_punto.dart](./Ejercicios%20DART/Relacion%204/ej04_punto.dart) — clase `Punto` en 3D con traslaciones en cada eje.
+- [ej05_vector.dart](./Ejercicios%20DART/Relacion%204/ej05_vector.dart) — clase `Vector` construida con dos `Punto`: traslación, producto por escalar, suma y producto vectorial.
+- [ej06_vector_refactorizado.dart](./Ejercicios%20DART/Relacion%204/ej06_vector_refactorizado.dart) — refactorizar un `Vector` generado por IA para que use `Punto` (y corregir su módulo).
+- [ej07_figuras.dart](./Ejercicios%20DART/Relacion%204/ej07_figuras.dart) — clase abstracta `Figura` con `Cuadrado`, `Circulo` y `Triangulo`, área y perímetro.
+- [ej08_cuenta_bancaria.dart](./Ejercicios%20DART/Relacion%204/ej08_cuenta_bancaria.dart) — `CuentaBancaria` con depósitos, extracciones y transferencias.
+- [ej09_cuentas_debito_credito.dart](./Ejercicios%20DART/Relacion%204/ej09_cuentas_debito_credito.dart) — `CuentaBancaria` abstracta con `CuentaDebito` y `CuentaCredito`.
+- [ej10_cuenta_sin_jerarquia.dart](./Ejercicios%20DART/Relacion%204/ej10_cuenta_sin_jerarquia.dart) — la misma cuenta sin herencia, con un límite como parámetro, y sus pros y contras.
+- [ej11_fraccion.dart](./Ejercicios%20DART/Relacion%204/ej11_fraccion.dart) — clase `Fraccion` con operaciones, simplificación y máximo común divisor.
+- [ej12_fraccion_comparable.dart](./Ejercicios%20DART/Relacion%204/ej12_fraccion_comparable.dart) — `FraccionComparable` como clase derivada con métodos de comparación.
+- [ej13_mixin_comparable.dart](./Ejercicios%20DART/Relacion%204/ej13_mixin_comparable.dart) — mixin genérico `Comparable<T>` reutilizable por cualquier clase.
+- [ej14_testing_punto_vector](./Ejercicios%20DART/Relacion%204/ej14_testing_punto_vector) — proyecto con tests de `Punto` y `Vector`.
+- [ej15_testing_cuentas](./Ejercicios%20DART/Relacion%204/ej15_testing_cuentas) — proyecto con tests de las cuentas de débito y crédito.
+- [ej16_proyecto_fraccion](./Ejercicios%20DART/Relacion%204/ej16_proyecto_fraccion) — proyecto con tests de la clase `Fraccion`.
+
+Los ejercicios 14, 15 y 16 se ejecutan desde su carpeta con `dart pub get` y `dart test`.
+
 ##  Resumen rápido
 
 - Relación 1: fundamentos, sintaxis y primeros pasos.
 - Relación 2: más profundidad, más lógica y más práctica real.
 - Relación 3: Strings, entrada de datos, conversiones y programas interactivos.
+- Relación 4: clases, herencia, clases abstractas, mixins y testing.
 
 <div align="center">
   <sub>Proyecto de prácticas de Dart y Flutter para la asignatura de Programación Multimedia.</sub>

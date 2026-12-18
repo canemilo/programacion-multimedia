@@ -4,11 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="a5830edd-e1ac-464d-bfb7-44b968771ae2" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Ejercicios DART/Relacion 1/15- lanzar dado n veces .dart" beforeDir="false" afterPath="$PROJECT_DIR$/Ejercicios DART/Relacion 1/15- lanzar dado n veces .dart" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Ejercicios DART/Relacion 2/ejercicio_18.dart" beforeDir="false" afterPath="$PROJECT_DIR$/Ejercicios DART/Relacion 2/ejercicio_18.dart" afterDir="false" />
-    </list>
+    <list default="true" id="a5830edd-e1ac-464d-bfb7-44b968771ae2" name="Changes" comment="" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -31,23 +27,23 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.5284173138006487" />
-      <entry key="MS500" value="3.46388824030061" />
-      <entry key="S2" value="5.1088414987473785" />
-      <entry key="S5" value="5.6149821459055715" />
-      <entry key="S10" value="5.802340186605112" />
-      <entry key="S30" value="5.932929687265811" />
-      <entry key="S60" value="5.966314365479464" />
-      <entry key="M2" value="5.983119371799163" />
-      <entry key="M5" value="5.993238649475391" />
-      <entry key="M10" value="5.996617806140455" />
-      <entry key="M15" value="5.99774486647507" />
-      <entry key="M30" value="5.998872264390107" />
-      <entry key="H1" value="5.999436089976042" />
-      <entry key="H2" value="5.999718034432374" />
-      <entry key="H4" value="5.999859014577163" />
-      <entry key="D1" value="5.999976502062986" />
-      <entry key="W1" value="5.999996643142879" />
+      <entry key="MS100" value="1.027615564194355" />
+      <entry key="MS500" value="1.9360695235517693" />
+      <entry key="S2" value="6.639511579785083" />
+      <entry key="S5" value="16.729729807329903" />
+      <entry key="S10" value="29.625039911515554" />
+      <entry key="S30" value="48.000746223309854" />
+      <entry key="S60" value="54.854562236831114" />
+      <entry key="M2" value="58.756213235272014" />
+      <entry key="M5" value="61.63483978953365" />
+      <entry key="M10" value="63.628945078189254" />
+      <entry key="M15" value="64.80216015420085" />
+      <entry key="M30" value="66.49218729396475" />
+      <entry key="H1" value="67.61916634476411" />
+      <entry key="H2" value="68.27410674091998" />
+      <entry key="H4" value="68.62766773378141" />
+      <entry key="D1" value="68.93659475992341" />
+      <entry key="W1" value="68.99090842962329" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -69,23 +65,23 @@
       <entry key="W1" value="0.0" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.4744578875761378" />
-      <entry key="MS500" value="3.375637908663328" />
-      <entry key="S2" value="5.066987804546589" />
-      <entry key="S5" value="5.595782155704464" />
-      <entry key="S10" value="5.792284835594623" />
-      <entry key="S30" value="5.929472090575554" />
-      <entry key="S60" value="5.964572040978013" />
-      <entry key="M2" value="5.982244805134787" />
-      <entry key="M5" value="5.99288800280498" />
-      <entry key="M10" value="5.996442345891629" />
-      <entry key="M15" value="5.997627862532342" />
-      <entry key="M30" value="5.998813747192418" />
-      <entry key="H1" value="5.999406827569761" />
-      <entry key="H2" value="5.999703402277266" />
-      <entry key="H4" value="5.999851698261605" />
-      <entry key="D1" value="5.999975282644003" />
-      <entry key="W1" value="5.999996468939358" />
+      <entry key="MS100" value="0.20203351472139547" />
+      <entry key="MS500" value="1.372033192973547" />
+      <entry key="S2" value="6.385217523040277" />
+      <entry key="S5" value="16.606409895901905" />
+      <entry key="S10" value="29.554934087990638" />
+      <entry key="S30" value="47.9737089173651" />
+      <entry key="S60" value="54.84036869996117" />
+      <entry key="M2" value="58.74892393560707" />
+      <entry key="M5" value="61.6318529164183" />
+      <entry key="M10" value="63.6274100816781" />
+      <entry key="M15" value="64.80111770906181" />
+      <entry key="M30" value="66.4916514827557" />
+      <entry key="H1" value="67.61889341841261" />
+      <entry key="H2" value="68.27396879972217" />
+      <entry key="H4" value="68.62759836188448" />
+      <entry key="D1" value="68.93658313930182" />
+      <entry key="W1" value="68.99090676805912" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -106,7 +102,7 @@
     "dart.analysis.tool.window.visible": "false",
     "git-widget-placeholder": "main",
     "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "C:/Users/dam2/Desktop/Programacion-Multimedia",
+    "last_opened_file_path": "C:/Users/dam2/Desktop/Programacion-Multimedia/Ejercicios DART",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
@@ -115,6 +111,12 @@
     "python.packages.toolwindow.project.migrated.to.right.top.v2": "true"
   }
 }]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\dam2\Desktop\Programacion-Multimedia\Ejercicios DART" />
+      <recent name="C:\Users\dam2\Desktop\Programacion-Multimedia\Ejercicios DART\Relacion 4" />
+    </key>
+  </component>
   <component name="RunManager">
     <configuration name="ejercicio_05.dart" type="DartCommandLineRunConfigurationType" factoryName="Dart Command Line Application" nameIsGenerated="true">
       <option name="filePath" value="$PROJECT_DIR$/Ejercicios DART/Relacion 3/ejercicio_05.dart" />
