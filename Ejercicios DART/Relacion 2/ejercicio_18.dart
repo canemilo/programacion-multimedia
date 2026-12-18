@@ -13,4 +13,7 @@ List<int> generarFibonacci(int n) {
 void main() {
   int n = 8;
   print(generarFibonacci(n));
+  int n2 =12;
+  print(generarFibonacci(n2));
+  
 }

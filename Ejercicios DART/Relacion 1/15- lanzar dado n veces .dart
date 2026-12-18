@@ -16,7 +16,7 @@ void main() {
   Random random = Random();
 
   // 3. La "bolsa" del dado trucado: el 6 aparece 3 veces
-  List<int> dadoTrucado =;
+  List<int> dadoTrucado = [1, 2, 3, 4, 5, 6, 6, 6];
 
   // 4. Lanzar el dado n veces
   for (int i = 0; i < veces; i++) {
